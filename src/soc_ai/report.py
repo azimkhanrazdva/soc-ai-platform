@@ -26,6 +26,8 @@ def write_report(metrics: dict, output_dir: str | Path = "reports", title: str =
     json_path = out / f"metrics-{ts}.json"
     pdf_path = out / f"report-{ts}.pdf"
     docx_path = out / f"report-{ts}.docx"
+    # QA rebuilds the report from the saved JSON, so build it from the same data in the same key order.
+    metrics = json.loads(json.dumps(metrics, ensure_ascii=False, sort_keys=True))
     document = build_document(metrics, title)
     md = "<!-- soc-report-v2 -->\n" + markdown_document(document)
     from .pdf_qa import check_pdf
