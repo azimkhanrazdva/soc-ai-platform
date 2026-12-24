@@ -1,5 +1,7 @@
 # SOC AI Platform
 
+[![CI](https://github.com/azimkhanrazdva/soc-ai-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/azimkhanrazdva/soc-ai-platform/actions/workflows/ci.yml)
+
 SOC AI Platform is a Python 3.11 toolkit for safe Splunk log extraction, chunked processing, privacy redaction, baseline anomaly analysis, benchmarking, and Markdown/HTML reporting.
 
 It is built for two modes:
